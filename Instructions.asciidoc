@@ -1,0 +1,59 @@
+************************ Creating a widget ************************
+
+1. Create an empty div which will hold the loading bar, for example:
+
+	<div id="loading-bar"></div>
+	
+2. Select that div with jQuery or getElementById
+
+   var loadingBarDiv = $('#loading-bar')
+   // or:
+   loadingBarDiv = document.getElementById('loading-bar');
+
+3. Specify options for the loading bar
+
+	var options = {
+		div: loadingBarDiv,
+		maxBars: 20
+	};
+   
+4. Create the loading bar and pass it the options
+
+	var loadingBar = new LoadingBar(options);
+	
+6. Animate the loading bar
+
+	loadingBar.animate();
+	
+
+You can also do steps 2-6 in one single step:
+
+	var loadingBar = new LoadingBar({
+		div: $('#loading-bar1'),
+		maxBars: 20
+	}).animate(500);// the default is 100 ms
+
+************************ Widget options ************************
+
+	var options = {
+		div: $('#loading-bar'),
+		maxBars: 20,
+		style: {
+			barFilledColor: '#f32102',
+			barEmptyColor: '#333',
+			containerColor: 'white',
+			barWidth: '10px',
+			percentageColor: 'black'
+		},
+		showPercentage: true
+	};
+	
+************************ Widget methods ************************
+
+	animate()
+	stopAnimation()
+	advanceBy()
+	advanceByPercentage()
+	setValue()
+	show()
+	hide()
