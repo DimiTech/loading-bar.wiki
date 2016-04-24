@@ -74,44 +74,44 @@ ____
 
 = Widget methods
 ____
-.*animate(milliseconds)*
+.*.animate(milliseconds)*
 Starts and repeats the loading animation.
 
 _milliseconds(optional)_ - Speed of animation in ms. (100ms is the default)
 ____
 
 ____
-.*stopAnimation()*
+.*.stopAnimation()*
 Stops the loading animation.
 ____
 
 ____
-.*advanceBy(noBars)*
+.*.advanceBy(noBars)*
 Advances the loading by a specified amount of bars.
 
 _noBars_ - Number of bars that you want to advance the loader by. Also takes negative values.
 ____
 
 ____
-.*advanceByPercentage(percent)*
+.*.advanceByPercentage(percent)*
 Advances the loading by a specified percentage.
 
 _percent_ - 0.01 = advance by 1%, 0.53 = advance by 53% ... Also takes negative values.
 ____
 
 ____
-.*setValue(percent)*
+.*.setValue(percent)*
 Sets the loading bar value to the specified percentage.
 
 _percent_ - 0.01 = set to 1%, 0.53 = set to 53% ...
 ____
 
 ____
-.*show()*
+.*.show()*
 Shows the widget. The widget is automatically shown when instantiated.
 ____
 
 ____
-.*hide()*
+.*.hide()*
 Hides the widget. When this method is called on a widget it stops it's animation.
 ____
