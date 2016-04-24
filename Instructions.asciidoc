@@ -29,7 +29,7 @@
 You can also do steps 2-6 in one single step:
 
 	var loadingBar = new LoadingBar({
-		div: $('#loading-bar1'),
+		div: $('#loading-bar'),
 		maxBars: 20
 	}).animate(500);// the default is 100 ms
 
