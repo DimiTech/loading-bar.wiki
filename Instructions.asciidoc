@@ -115,3 +115,8 @@ ____
 .*.hide()*
 Hides the widget. When this method is called on a widget it stops it's animation.
 ____
+
+____
+.*.reset()*
+Resets the entire loading bar.
+____
