@@ -1,4 +1,4 @@
-************************ Creating a widget ************************
+= Creating a widget
 
 1. Create an empty div which will hold the loading bar, for example:
 
@@ -33,27 +33,85 @@ You can also do steps 2-6 in one single step:
 		maxBars: 20
 	}).animate(500);// the default is 100 ms
 
-************************ Widget options ************************
+= Widget options
+
+Here's an example how you would use all of the provided options for your widget:
 
 	var options = {
 		div: $('#loading-bar'),
 		maxBars: 20,
+		showPercentage: true,
 		style: {
 			barFilledColor: '#f32102',
 			barEmptyColor: '#333',
 			containerColor: 'white',
 			barWidth: '10px',
 			percentageColor: 'black'
-		},
-		showPercentage: true
+		}
 	};
-	
-************************ Widget methods ************************
 
-	animate()
-	stopAnimation()
-	advanceBy()
-	advanceByPercentage()
-	setValue()
-	show()
-	hide()
+
+____
+*div (required)* - Specifies the <div> element that you want to instantiate the widget on. The <div> can be brought in either by using _document.getElementById('divId')_ or a jQuery selector _$('#divId')_.
+____
+
+____
+*maxBars* - The number of bars the loader will have.
+____
+
+____
+*showPercentage* - Show or hide the percentage text display. The default is hidden.
+____
+
+____
+.*style* - Specifies the following style options:
+	barFilledColor   - color of 'loaded' bars
+	barEmptyColor    - color of 'not loaded' bars
+	containerColor   - color of the container
+	barWidth         - pretty self explanatory :)
+	percentageColor  - color of the percentage text
+____
+
+= Widget methods
+____
+.*animate(milliseconds)*
+Starts and repeats the loading animation.
+
+_milliseconds(optional)_ - Speed of animation in ms. (100ms is the default)
+____
+
+____
+.*stopAnimation()*
+Stops the loading animation.
+____
+
+____
+.*advanceBy(noBars)*
+Advances the loading by a specified amount of bars.
+
+_noBars_ - Number of bars that you want to advance the loader by. Also takes negative values.
+____
+
+____
+.*advanceByPercentage(percent)*
+Advances the loading by a specified percentage.
+
+_percent_ - 0.01 = advance by 1%, 0.53 = advance by 53% ... Also takes negative values.
+____
+
+____
+.*setValue(percent)*
+Sets the loading bar value to the specified percentage.
+
+_percent_ - 0.01 = set to 1%, 0.53 = set to 53% ...
+____
+
+____
+.*show()*
+Shows the widget. The widget is automatically shown when instantiated.
+____
+
+____
+.*hide()*
+Hides the widget. When this method is called on a widget it stops it's animation.
+____
