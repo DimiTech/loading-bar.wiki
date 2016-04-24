@@ -1,6 +1,6 @@
 = Creating a widget
 
-First make sure you've downloaded the .js and .css files from the dist folder and that you have them in your project folder and inside your <head> element of the page.
+First make sure you've downloaded the .js and .css files from the https://github.com/Dusan-Dimitric/loading-bar/tree/master/dist[dist folder] and that you have them in your project folder and inside your <head> element.
 
 	<!-- Loading bar -->
 	<link href="css/loading-bar.min.css" rel="stylesheet" type="text/css">
