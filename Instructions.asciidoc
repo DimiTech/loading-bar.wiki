@@ -6,7 +6,8 @@ The easiest way to start is to download the entire repository and look into the 
 
 Here's an example how you would use all of the provided options for your widget (you can specify them in any order):
 
-	var options = { canvas: document.getElementById('pot3'), 
+	var options = { 
+		canvas: document.getElementById('canvasId'), 
 		spritesheetUrl: '../src/img/decapitator_pot_med.png',
 		bgImgUrl: '../src/img/decapitator_background_md.png',
 		bounds: {
@@ -21,11 +22,15 @@ ____
 ____
 
 ____
-*maxBars* - The number of bars the loader will have.
+*spritesheetUrl (required)* - URL pointing to the sprite sheet from which to draw the knobs.
 ____
 
 ____
-*showPercentage* - Show or hide the percentage text display. The default is hidden.
+*bgImgUrl* - URL pointing to the background image file. In our case the background image contains dial plate (you can see it in demo2.html).
+____
+
+____
+*verticalDrag* - This is set to _true_ if you want the user to control the knobs by clicking and dragging the mouse up or down. The default value is _false_, which means the knobs are controlled by rotation. If you're using smaller knobs it's probably better to set verticalDrag to _true_.
 ____
 
 ____
