@@ -4,7 +4,7 @@ The easiest way to start is to download the entire repository and look into the 
 
 = Widget options
 
-Here's an example how you would use all of the provided options for your widget:
+Here's an example how you would use all of the provided options for your widget (you can specify them in any order):
 
 	var options = { canvas: document.getElementById('pot3'), 
 		spritesheetUrl: '../src/img/decapitator_pot_med.png',
@@ -17,7 +17,7 @@ Here's an example how you would use all of the provided options for your widget:
 
 
 ____
-*div (required)* - Specifies the <div> element that you want to instantiate the widget on. The <div> can be brought in either by using _document.getElementById('divId')_ or a jQuery selector _$('#divId')_.
+*canvas (required)* - Specifies the <canvas> element that you want to instantiate the widget on. The <canvas> can be brought in by using _document.getElementById('canvasId')_.
 ____
 
 ____
