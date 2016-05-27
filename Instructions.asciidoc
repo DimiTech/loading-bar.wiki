@@ -41,6 +41,7 @@ ____
 .*bounds* - Sets the limits on how far to the left or to the right the knob can be turned. This is only a visual thing, the value of the knob still ranges from 0 to 100.
 	left     - left bound  (min. and default values are 0)
 	right    - right bound (max. and default values are 100)
+____
 
 = Widget methods
 ____
