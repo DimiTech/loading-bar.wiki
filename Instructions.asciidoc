@@ -45,49 +45,20 @@ ____
 
 = Widget methods
 ____
-.*.animate(milliseconds)*
-Starts and repeats the loading animation.
-
-_milliseconds(optional)_ - Speed of animation in ms. (100ms is the default)
+.*.getValue()*
+Returns the potentiometer value. (Potentiometer's value ranges from 0 to 100).
 ____
 
 ____
-.*.stopAnimation()*
-Stops the loading animation.
+.*.setValue(value)*
+Sets the potentiometer's value and positions it properly.
+
+_value_ - Integer value from 0 to 100.
 ____
 
-____
-.*.advanceBy(noBars)*
-Advances the loading by a specified amount of bars.
 
-_noBars_ - Number of bars that you want to advance the loader by. Also takes negative values.
+= Widget events
 ____
-
-____
-.*.advanceByPercentage(percent)*
-Advances the loading by a specified percentage.
-
-_percent_ - 0.01 = advance by 1%, 0.53 = advance by 53% ... Also takes negative values.
-____
-
-____
-.*.setValue(percent)*
-Sets the loading bar value to the specified percentage.
-
-_percent_ - 0.01 = set to 1%, 0.53 = set to 53% ...
-____
-
-____
-.*.show()*
-Shows the widget. The widget is automatically shown when instantiated.
-____
-
-____
-.*.hide()*
-Hides the widget. When this method is called on a widget it stops it's animation.
-____
-
-____
-.*.reset()*
-Resets the entire loading bar.
+.*.getValue()*
+Returns the potentiometer value. (Potentiometer's value ranges from 0 to 100).
 ____
