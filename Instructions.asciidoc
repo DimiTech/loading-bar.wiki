@@ -1,60 +1,19 @@
 = Creating a widget
 
-First make sure you've downloaded the .js and .css files from the https://github.com/Dusan-Dimitric/loading-bar/tree/master/dist[dist folder] and that you have them in your project folder and inside your <head> element.
-
-	<!-- Loading bar -->
-	<link href="css/loading-bar.min.css" rel="stylesheet" type="text/css">
-	<script src="js/loading-bar.min.js" type="text/javascript"></script>
-
-1. Create an empty div which will hold the loading bar, for example:
-
-	<div id="loading-bar"></div>
-	
-2. Select that div with jQuery or getElementById
-
-   var loadingBarDiv = $('#loading-bar')
-   // or:
-   loadingBarDiv = document.getElementById('loading-bar');
-
-3. Specify options for the loading bar
-
-	var options = {
-		div: loadingBarDiv,
-		maxBars: 20
-	};
-   
-4. Create the loading bar and pass it the options
-
-	var loadingBar = new LoadingBar(options);
-	
-6. Animate the loading bar
-
-	loadingBar.animate();
-	
-
-You can also do steps 2-6 in one single step:
-
-	var loadingBar = new LoadingBar({
-		div: $('#loading-bar'),
-		maxBars: 20
-	}).animate(500);// the default is 100 ms
+The easiest way to start is to download the entire repository and look into the demo folder where you can see and fiddle with working examples.
 
 = Widget options
 
 Here's an example how you would use all of the provided options for your widget:
 
-	var options = {
-		div: $('#loading-bar'),
-		maxBars: 20,
-		showPercentage: true,
-		style: {
-			barFilledColor: '#f32102',
-			barEmptyColor: '#333',
-			containerColor: 'white',
-			barWidth: '10px',
-			percentageColor: 'black'
+	var options = { canvas: document.getElementById('pot3'), 
+		spritesheetUrl: '../src/img/decapitator_pot_med.png',
+		bgImgUrl: '../src/img/decapitator_background_md.png',
+		bounds: {
+			left: 8,
+			right: 92
 		}
-	};
+	};	
 
 
 ____
