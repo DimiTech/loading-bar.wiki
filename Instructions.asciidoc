@@ -77,6 +77,6 @@ You can listen to these events like this:
 
 The event object itself comes with 2 (relevant) properties - _srcValue_ and _srcId_.
 
-_srcValue_ gives us the numeric value (0-100) of the knob that's emitting the event.
+.*_event.srcValue_* gives us the numeric value (0-100) of the knob that's emitting the event.
 
-_srcId_ gives us the _id_ of the canvas element whose knob is emitting the event.
+.*_event.srcId_* gives us the _id_ of the canvas element whose knob is emitting the event.
