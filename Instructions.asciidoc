@@ -71,5 +71,6 @@ ____
 You can listen to these events like this:
 
 	document.addEventListener('potDoubleClick', function(event) {
-
+		var sourceValue    = event.srcValue;
+		var eventEmitterId = event.srcId;
 	}, false);
