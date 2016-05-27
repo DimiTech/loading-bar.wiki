@@ -30,17 +30,17 @@ ____
 ____
 
 ____
-*verticalDrag* - This is set to _true_ if you want the user to control the knobs by clicking and dragging the mouse up or down. The default value is _false_, which means the knobs are controlled by rotation. If you're using smaller knobs it's probably better to set verticalDrag to _true_.
+*verticalDrag* - This is set to _true_ if you want the user to control the knobs by clicking and dragging the mouse up or down. The default value is _false_, which means the knobs are controlled by rotation. If you're using smaller knobs it's probably better to set _verticalDrag_ to _true_.
 ____
 
 ____
-.*style* - Specifies the following style options:
-	barFilledColor   - color of 'loaded' bars
-	barEmptyColor    - color of 'not loaded' bars
-	containerColor   - color of the container
-	barWidth         - pretty self explanatory :)
-	percentageColor  - color of the percentage text
+*sensitivity* - If you're using _verticalDrag_ you can specify this option. It determines how easy or hard it is to move the knobs by dragging the mouse. The default _sensitivity_ value is 3. If you want the knobs to rotate more easily set it to a lower number and vice-versa.
 ____
+
+____
+.*bounds* - Sets the limits on how far to the left or to the right the knob can be turned. This is only a visual thing, the value of the knob still ranges from 0 to 100.
+	left     - left bound  (min. and default values are 0)
+	right    - right bound (max. and default values are 100)
 
 = Widget methods
 ____
